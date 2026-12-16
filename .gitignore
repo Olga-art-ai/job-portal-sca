@@ -36,3 +36,7 @@ htmlcov/
 
 # Migrations (if you later add Flask-Migrate)
 migrations/
+
+# Local SCA lab artifacts
+audit-*.json
+requirements-before.txt
